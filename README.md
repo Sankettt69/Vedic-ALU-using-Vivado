@@ -101,18 +101,6 @@ alu_vedic_wrapper1        (top module used for implementation)
 
 ---
 
-## 🔬 Simulation & Verification
-
-`tb_alu_vedic.v` applies test vectors to the ALU and checks the outputs in the Vivado simulator.
-
-> **TODO:** List what the testbench covers (operations tested, corner cases such as multiply by zero, divide-by-zero, maximum values).
-
-To run it, set `tb_alu_vedic` as the simulation top and select **Run Behavioral Simulation**.
-
-> **TODO:** Add a waveform screenshot, for example `![Simulation Waveform](Simulation_Waveform.png)`.
-
----
-
 ## 🧩 RTL & Schematic Design
 
 ### 1. Elaborated Design
