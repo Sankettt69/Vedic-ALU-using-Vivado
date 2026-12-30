@@ -31,9 +31,9 @@ Multiplication uses the **Urdhva-Tiryagbhyam** sutra and division uses **Paravar
 | Component | Technology |
 |-----------|------------|
 | Hardware Description Language | Verilog HDL |
-| Design & Simulation Tool | Xilinx Vivado (`TODO: version`) |
+| Design & Simulation Tool | Xilinx Vivado |
 | Arithmetic Style | Vedic mathematics (Urdhva-Tiryagbhyam, Paravartya-Yojayet) |
-| Target Device | Xilinx Artix-7 (32,600 LUTs, 65,200 FFs) `TODO: exact part number` |
+| Target Device | Xilinx Artix-7 (32,600 LUTs, 65,200 FFs) |
 | Constraints | `constraints_vedic.xdc` |
 | Verification | Testbench, Vivado Simulator (XSim) |
 
